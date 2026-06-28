@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSA Lab — Visual Data Structures &amp; Algorithms</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="dark">
+
+<!-- ===================== NAVBAR ===================== -->
+<header class="navbar">
+  <button class="hamburger" id="hamburgerBtn" aria-label="Toggle sidebar">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="brand" onclick="goHome()">
+    <span class="brand-mark">DSA</span><span class="brand-sub">/LAB</span>
+  </div>
+  <div class="navbar-search">
+    <input type="text" id="globalSearch" placeholder="Jump to a structure or algorithm…">
+    <div class="search-results" id="searchResults"></div>
+  </div>
+  <div class="navbar-right">
+    <span class="streak-pill" id="streakPill">0 modules visited</span>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <svg id="iconMoon" viewBox="0 0 24 24" width="18" height="18"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="shell">
+  <!-- ===================== SIDEBAR ===================== -->
+  <aside class="sidebar" id="sidebar">
+    <nav class="side-nav" id="sideNav"></nav>
+  </aside>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main class="content" id="content">
+    <!-- views injected here -->
+  </main>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="visualizers.js"></script>
+<script src="algorithms.js"></script>
+</body>
+</html>
